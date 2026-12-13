@@ -1,0 +1,14 @@
+.bouton-retour {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #e67e22; /* Couleur orange chaleureuse */
+    color: white;
+    text-decoration: none; /* Enlève le soulignement du lien */
+    border-radius: 5px; /* Coins arrondis */
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.bouton-retour:hover {
+    background-color: #d35400; /* Couleur légèrement plus foncée au survol */
+}
